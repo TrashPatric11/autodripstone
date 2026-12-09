@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "autodrip",
+  "version": "${version}",
+  "name": "AutoDripstone",
+  "description": "Stawia dripstone pod klapa i otwiera klape, zeby spadl na gracza. Dziala razem z Sodium.",
+  "authors": ["you"],
+  "environment": "client",
+  "entrypoints": { "client": ["pl.autodrip.AutoDripstoneClient"] },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": { "sodium": "*" }
+}
